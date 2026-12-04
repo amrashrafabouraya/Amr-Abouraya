@@ -1,3 +1,5 @@
+<img src="assets/amr.png" alt="Amr Abouraya" width="170" align="right">
+
 # Hi, I'm Amr Abouraya 👋
 
 **Finance professional · Finance & AI Automation · Cairo, Egypt**
