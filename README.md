@@ -4,6 +4,8 @@
 
 **Finance professional · Finance & AI Automation · Cairo, Egypt**
 
+🌐 [Website & services](https://amrashrafabouraya.github.io/abouraya_portfolio/) · 💼 [LinkedIn](https://www.linkedin.com/in/amrabouraya) · ✉️ [amrashrafabouraya@gmail.com](mailto:amrashrafabouraya@gmail.com)
+
 I work in multinational group finance: record-to-report for European entities, weekly cash flow forecasting, month-end close, IFRS reporting and audit support. I build models, templates and small tools that make finance faster and more reliable, and I use AI where it saves time without giving up control.
 
 ---
