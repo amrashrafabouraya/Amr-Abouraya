@@ -2,38 +2,36 @@
 
 # Hi, I'm Amr Abouraya 👋
 
-**Finance professional · Finance & AI Automation · Cairo, Egypt**
+**Finance consultant · Bookkeeping and finance models in Excel, Google Sheets and AI · Cairo, Egypt**
 
 🌐 [Website & services](https://amrashrafabouraya.github.io/abouraya_portfolio/) · 💼 [LinkedIn](https://www.linkedin.com/in/amrabouraya) · ✉️ [amrashrafabouraya@gmail.com](mailto:amrashrafabouraya@gmail.com)
 
-I work in multinational group finance: record-to-report for European entities, weekly cash flow forecasting, month-end close, IFRS reporting and audit support. I build models, templates and small tools that make finance faster and more reliable, and I use AI where it saves time without giving up control.
+I keep books and build finance models for agencies, service SMEs and startups: cash forecasts, management reports, budgets, 3-statement and valuation models, plus small tools that take the manual work out of reconciliations and reporting. My background is multi-entity group finance under IFRS: record-to-report, month-end close, cash forecasting and audit support.
 
 ---
 
-### What I work on
+### What I build
 
-| Area | Highlights |
+| Model or tool | What it gives you |
 |---|---|
-| **Record to Report** | Month-end close for multi-country entities, intercompany reconciliations, GL ownership, consolidation support |
-| **Cash & treasury** | Weekly cash flow forecasting, 13-week cash views, bank vs ledger reconciliation |
-| **IFRS** | IFRS 16 (lessee and lessor), IFRS 9 / ECL exposure from consumer lending and leasing |
-| **Compliance & audit** | External audit support, statutory and tax compliance across European jurisdictions |
-| **Modelling & reporting** | 3-statement models, DCF valuation, budgets, management reporting packs, KPI dashboards |
-| **Automation** | Python and Excel tools for reconciliations, forecasting and reporting; AI-assisted commentary and checklists |
+| **Monthly bookkeeping** | Clean books every month, bank reconciliation, AR/AP aging and a month-end trial balance |
+| **13-week cash flow forecast** | Weekly cash in and out, with low-cash alerts against a minimum balance |
+| **Management reporting pack** | Trial balance to management P&L, balance sheet and KPIs |
+| **Budget & headcount plan** | Driver-based 12-month budget you can change in minutes |
+| **DCF valuation model** | 5-year DCF with WACC, terminal value and sensitivity |
+| **3-statement model** | Linked P&L, balance sheet and cash flow that balance every year |
+| **Reconciliation & AI automation** | Python and Excel tools that match bank and ledger exports and draft commentary |
 
 ### Tools
 
-`Excel` `Power BI` `Python (pandas)` `Odoo` `SQL basics` `AI assistants`
+`Excel` `Google Sheets` `Power BI` `Python (pandas)` `AI assistants`
 
-### Credentials
-
-- **FMVA®** (Financial Modeling & Valuation Analyst), CFI
-- **ACCA**, in progress
+<sub>FMVA® (CFI) · ACCA student</sub>
 
 ---
 
 ### 📂 Portfolio
 
-**[Finance portfolio →](https://github.com/amrashrafabouraya/abouraya_portfolio)**: Excel model templates (13-week cash flow, reporting pack, budget, DCF, 3-statement model) and Python finance automation tools, all built on illustrative data.
+**[Finance portfolio →](https://github.com/amrashrafabouraya/abouraya_portfolio)**: free lite Excel templates and Python finance tools, all built on illustrative data.
 
-<sub>All examples in my repositories use made-up, illustrative numbers. No employer or client data is ever published here.</sub>
+<sub>All examples in my repositories use made-up, illustrative numbers. No employer or client data is published here. Templates are examples, not financial advice.</sub>
