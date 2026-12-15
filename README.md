@@ -26,7 +26,7 @@ I keep books and build finance models for agencies, service SMEs and startups: c
 
 `Excel` `Google Sheets` `Power BI` `Python (pandas)` `AI assistants`
 
-<sub>FMVA® (CFI) · ACCA student</sub>
+<sub>ACCA student</sub>
 
 ---
 
